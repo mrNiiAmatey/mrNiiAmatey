@@ -1,99 +1,68 @@
 # Nii Amatey Tagoe
 
-**Software Engineer** | Java & Spring Boot | AWS Serverless | Full-Stack Development
+**DevOps & Cloud** | AWS • Docker • GitHub Actions • Linux • Bash • Python
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrarmahtey/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](armahtey@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:armahtey@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white)](https://mrniiamateytagoe.dev/)
 
----
+I containerize applications, automate builds and tests, script on Linux, and build serverless apps on AWS. I come from a software development background, so I understand the code I'm shipping as well as the pipeline that ships it.
 
-## About Me
-
-Software Engineer pursuing a B.S. in Computer Science at Southern New Hampshire University (Expected 2025). I build **production-ready backend services** and **cloud-native applications** with a focus on clean architecture, comprehensive testing, and professional documentation.
-
-Currently seeking **Software Engineer / Backend / Cloud** roles where I can apply my experience building RESTful APIs, microservices, and serverless architectures.
+**Open to:** DevOps, Cloud, and Platform Engineering roles (DFW area or remote)
 
 ---
 
-## Technical Skills
+## DevOps Skills
 
-**Languages:** Java (Primary) • Python • JavaScript/TypeScript  
-**Backend:** Spring Boot • Node.js • Express • REST API Design  
-**Cloud & DevOps:** AWS (Lambda, API Gateway, DynamoDB, S3, CloudFront) • Docker • GitHub Actions CI/CD  
-**Databases:** MongoDB • DynamoDB • PostgreSQL  
-**Testing & Quality:** JUnit • Jest • Test-Driven Development • Code Documentation
-
----
-
-## Featured Projects
-
-### 🔲 [QR Code Generator Microservice](https://github.com/mrNiiAmatey/QRCode-Generator)
-Production-ready Spring Boot REST API for generating customizable QR codes with professional engineering practices.
-- **Tech:** Java 17, Spring Boot 3.x, ZXing Library, Maven
-- **Highlights:** Comprehensive input validation, proper HTTP status codes (400/500), configurable size/format/error-correction, full test coverage, JavaDoc documentation
-- **Why it matters:** Demonstrates enterprise Java patterns, RESTful API design, and production-grade error handling
-
-### ☁️ [Full-Stack Serverless Q&A Platform](https://github.com/mrNiiAmatey/FullStackII_SNHU_AWS_Conpect)
-Secure serverless application with Angular frontend deployed on AWS infrastructure.
-- **Tech:** AWS Lambda, API Gateway, DynamoDB, S3, CloudFront, Angular, IAM
-- **Highlights:** CRUD operations with IAM security, CORS configuration, S3/CloudFront static hosting
-- **Why it matters:** End-to-end cloud architecture with security best practices
-
-### 🌐 [MEAN Stack Travel Application](https://github.com/mrNiiAmatey/cs465_FULLSTACK)
-Full-stack web application demonstrating MVC architecture and RESTful API integration.
-- **Tech:** MongoDB, Express.js, Angular, Node.js
-- **Highlights:** Admin interface, secure API endpoints, component-based frontend architecture
-- **Why it matters:** Shows understanding of full-stack patterns and modern web development
-
-### 🤖 [Deep Q-Learning Treasure Maze](https://github.com/mrNiiAmatey/CS370Deep_Q-Learning)
-Reinforcement learning agent using Deep Q-Networks to solve pathfinding challenges.
-- **Tech:** Python, Keras/TensorFlow, NumPy
-- **Highlights:** Experience replay, epsilon-greedy exploration, neural network architecture
-- **Why it matters:** Applied machine learning with practical problem-solving
-
-### 📊 [Animal Shelter Dashboard](https://github.com/mrNiiAmatey/CS340Animalshelter_Tagoe)
-Data-driven dashboard with CRUD operations and aggregation pipelines.
-- **Tech:** Python, PyMongo, MongoDB, Dash/Plotly
-- **Highlights:** Database indexing, complex queries, interactive visualizations
-- **Why it matters:** Demonstrates data engineering and Python backend skills
+| Area | What I've worked with |
+|---|---|
+| **Cloud (AWS)** | Lambda, API Gateway, DynamoDB, S3, CloudFront, IAM |
+| **Containers** | Docker: multi-stage builds, non-root users, health checks |
+| **CI/CD** | GitHub Actions: build, test, and package workflows with build artifacts |
+| **Linux & scripting** | Bash, Python, and standard Linux tools (`awk`, `grep`, `ps`, `top`, `df`) |
+| **Monitoring** | Server health scripts, Spring Boot Actuator health endpoints |
+| **Build & version control** | Maven, Git, GitHub |
 
 ---
 
-## Currently Learning
+## DevOps Projects
 
-- Advanced **Java multithreading** and concurrency patterns
-- **System design** principles for distributed systems
-- **Competitive programming** and algorithm optimization (HackerRank, LeetCode)
+### 🐧 [Linux Server Stats](https://github.com/mrNiiAmatey/Linux_Server_Stats)
+A Bash script that gives a quick health snapshot of a Linux server.
+- Reports CPU, memory, disk, load average, top processes, and failed login attempts
+- Finds the right auth log on different Linux distributions
+- Uses only built-in tools, so there is nothing to install
 
----
+**Tech:** Bash, Linux, awk
 
-## GitHub Activity
+### 🐳 [Containerized Portfolio App](https://github.com/mrNiiAmatey/Portfolio-SpringBoot)
+A Spring Boot web app packaged with Docker, with a GitHub Actions workflow.
+- Multi-stage Dockerfile keeps build tools out of the final image
+- Runs as a non-root user, with a container health check
+- Workflow is set up to build, test, and package the app and save the JAR as an artifact
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrNiiAmatey&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-</p>
+**Tech:** Docker, GitHub Actions, Maven, Spring Boot Actuator
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mrNiiAmatey&hide_border=true" alt="GitHub Streak" />
-</p>
+### ☁️ [Serverless Q&A Platform](https://github.com/mrNiiAmatey/FullStackII_AWS_Conpect)
+A Q&A app that runs on AWS with no servers to manage.
+- REST API built with API Gateway and Lambda, storing data in DynamoDB
+- Frontend hosted on S3 and delivered through CloudFront
+- CORS configured between the frontend and the API
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrNiiAmatey&layout=compact&hide_border=true&langs_count=6" alt="Top Languages" />
-</p>
+**Tech:** AWS Lambda, API Gateway, DynamoDB, S3, CloudFront
+
+### ⚙️ [Task Tracker CLI](https://github.com/mrNiiAmatey/task-tracker-cli)
+A Python command-line tool designed to work well inside scripts.
+- Clear exit codes (`0` for success, `1` for errors), so it works with shell scripts and CI steps
+- Validates input and shows clear error messages
+- No external dependencies
+
+**Tech:** Python, JSON
 
 ---
 
 ## Let's Connect
 
-I'm actively seeking **Software Engineering opportunities** in backend development, cloud architecture, and full-stack roles. Open to both on-site (DFW area) and remote positions.
-
-📫 **Email:** armahtey@gmail.com  
-💼 **LinkedIn:** https://www.linkedin.com/in/mrarmahtey/ 
-📄 **Resume:** 
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mrNiiAmatey&style=flat-square&color=blue" alt="Profile Views" />
-</p>
+📫 **Email:** [armahtey@gmail.com](mailto:armahtey@gmail.com)  
+💼 **LinkedIn:** [in/mrarmahtey](https://www.linkedin.com/in/mrarmahtey/)  
+🌐 **Portfolio:** [mrniiamateytagoe.dev](https://mrniiamateytagoe.dev/)
